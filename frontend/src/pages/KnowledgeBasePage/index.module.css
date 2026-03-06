@@ -1,0 +1,46 @@
+.page {
+  width: 100%;
+}
+
+.heroCard,
+.panelCard {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(16, 28, 46, 0.9), rgba(11, 21, 36, 0.82));
+  border: 1px solid rgba(126, 248, 255, 0.12);
+  box-shadow: 0 18px 48px rgba(3, 10, 20, 0.36);
+}
+
+.heroCard::before,
+.panelCard::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(126, 248, 255, 0.35), transparent);
+}
+
+.title,
+.desc {
+  color: #f8fbff !important;
+}
+
+.desc {
+  margin-bottom: 0 !important;
+  opacity: 0.78;
+}
+
+.reindexBlock {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.panelCard :global(.ant-card-head-title),
+.panelCard :global(.ant-list-item-meta-title),
+.panelCard :global(.ant-list-item-meta-description),
+.panelCard :global(.ant-statistic-title),
+.panelCard :global(.ant-statistic-content) {
+  color: #f8fbff !important;
+}

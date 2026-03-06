@@ -1,0 +1,9 @@
+.wrapper {
+  position: fixed;
+  z-index: 1200;
+}
+
+.button {
+  right: auto !important;
+  inset-inline-end: auto !important;
+}

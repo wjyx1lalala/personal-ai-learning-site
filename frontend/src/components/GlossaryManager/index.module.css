@@ -1,0 +1,60 @@
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.toolbar {
+  margin-bottom: 24px;
+  background: rgba(12, 22, 37, 0.76);
+  border: 1px solid rgba(120, 160, 255, 0.12);
+}
+
+.search {
+  width: 400px;
+}
+
+.tagFilter {
+  margin-bottom: 20px;
+}
+
+.tagIcon {
+  margin-right: 8px;
+}
+
+.filterTag {
+  cursor: pointer;
+}
+
+.list {
+  min-height: 400px;
+}
+
+.loading {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed rgba(129, 171, 255, 0.22);
+  border-radius: 20px;
+  background: rgba(8, 24, 42, 0.38);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search {
+    width: 100%;
+  }
+}

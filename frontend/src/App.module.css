@@ -1,0 +1,189 @@
+.appShell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(52, 92, 255, 0.16), transparent 28%),
+    radial-gradient(circle at left center, rgba(0, 255, 209, 0.06), transparent 24%),
+    transparent;
+}
+
+.sider {
+  position: sticky !important;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, rgba(7, 17, 31, 0.96), rgba(10, 20, 36, 0.88)) !important;
+  border-right: 1px solid rgba(129, 171, 255, 0.12);
+  box-shadow: 20px 0 50px rgba(0, 0, 0, 0.22);
+}
+
+.brandBlock {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 24px 18px 16px;
+}
+
+.brandIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(126, 248, 255, 0.32);
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.18), transparent 32%),
+    linear-gradient(135deg, rgba(33, 93, 255, 0.52), rgba(14, 219, 199, 0.22));
+  color: #dff9ff;
+  box-shadow: 0 12px 30px rgba(58, 112, 255, 0.24);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.brandTitle,
+.brandSubtitle {
+  color: #f6fbff !important;
+}
+
+.brandTitle {
+  margin: 0 !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+}
+
+.brandSubtitle {
+  font-size: 12px;
+  opacity: 0.68;
+  line-height: 1.6;
+}
+
+.menu {
+  margin-top: 10px;
+  background: transparent !important;
+  border-inline-end: none !important;
+}
+
+.mobileDrawer :global(.ant-drawer-content),
+.mobileDrawer :global(.ant-drawer-header) {
+  background: rgba(9, 19, 33, 0.96) !important;
+}
+
+.drawerTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f7fbff;
+}
+
+.drawerIcon {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(33, 93, 255, 0.52), rgba(14, 219, 199, 0.22));
+  border: 1px solid rgba(126, 248, 255, 0.22);
+}
+
+.mainLayout {
+  background: transparent;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: auto;
+  margin: 18px 18px 0;
+  padding: 22px 24px;
+  background: linear-gradient(180deg, rgba(11, 20, 34, 0.82), rgba(11, 20, 34, 0.62));
+  border: 1px solid rgba(129, 171, 255, 0.12);
+  border-radius: 22px;
+  box-shadow: 0 20px 44px rgba(2, 10, 20, 0.34);
+  backdrop-filter: blur(18px);
+}
+
+.headerMain {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.menuButton {
+  margin-top: 4px;
+  color: #edf4ff !important;
+  background: rgba(12, 22, 37, 0.72) !important;
+  border: 1px solid rgba(120, 160, 255, 0.12);
+}
+
+.headerTitle,
+.headerDesc {
+  color: #f7fbff !important;
+}
+
+.headerEyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: rgba(126, 248, 255, 0.82) !important;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.headerTitle {
+  margin: 0 !important;
+  font-size: 24px !important;
+  letter-spacing: 0.01em;
+}
+
+.headerDesc {
+  display: inline-block;
+  margin-top: 6px;
+  opacity: 0.74;
+}
+
+.headerTag {
+  border-radius: 999px;
+  padding-inline: 12px;
+  padding-block: 3px;
+  font-size: 12px;
+}
+
+.content {
+  padding: 22px 18px 40px;
+}
+
+.content > * {
+  max-width: 1600px;
+}
+
+@media (max-width: 1024px) {
+  .appShell {
+    display: block;
+  }
+
+  .sider {
+    position: static !important;
+    height: auto;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .header {
+    margin: 14px 14px 0;
+    padding: 18px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .headerMain {
+    width: 100%;
+  }
+
+  .content {
+    padding: 18px 14px 32px;
+  }
+}
